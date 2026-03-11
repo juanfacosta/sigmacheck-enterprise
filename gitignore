@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logos / branding (add your own)
+logo_empresa.png
+logo_app.png
+
+# Temp files
+*.tmp
+temp_*.png
+
+# OS
+.DS_Store
+Thumbs.db
