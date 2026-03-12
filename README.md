@@ -6,7 +6,9 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.x-red?logo=streamlit)](https://streamlit.io)
 [![ISO 22514-2](https://img.shields.io/badge/Standard-ISO%2022514--2-green)](https://www.iso.org)
 [![License](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit)](https://juanfacosta-sigmacheck-enterprise-app-3olitl.streamlit.app/)
 
+**[▶ Live Demo — Click to open the app](https://juanfacosta-sigmacheck-enterprise-app-3olitl.streamlit.app/)**
 ---
 
 ## 🎯 What problem does this solve?
@@ -63,7 +65,7 @@ This repository runs with **100% synthetic data** — no database required.
 
 ```bash
 # 1. Clone
-git clone https://github.com/YOUR_USERNAME/sigmacheck-enterprise.git
+git clone https://github.com/juanfacosta/sigmacheck-enterprise.git
 cd sigmacheck-enterprise
 
 # 2. Install dependencies
